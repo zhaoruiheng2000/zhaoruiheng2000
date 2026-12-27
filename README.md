@@ -15,11 +15,9 @@ AI Agent / RAG / 数据分析 / 电商与 B 端业务闭环
 
 ### 1. [Worldloom（织界）](https://github.com/zhaoruiheng2000/worldloom) · 开源 AI 原生 3D 世界运行时
 
-[![Worldloom 示例世界](https://raw.githubusercontent.com/zhaoruiheng2000/worldloom/main/docs/reviews/assets/m4-textures-shadows.webp)](https://zhaoruiheng2000.github.io/worldloom/)
-
 TypeScript + 原生 WebGPU/WGSL 自研，零运行时依赖。世界由可校验的 JSON 描述，支持浏览器内漫游、第一人称游玩、编辑器、AI 协作协议、纹理/阴影、`.worldpack` 世界包与版本对比。
 
-**在线体验：** <https://zhaoruiheng2000.github.io/worldloom/>
+**在线体验：** <https://zhaoruiheng2000.github.io/worldloom/> · [查看示例截图](https://github.com/zhaoruiheng2000/worldloom/blob/main/docs/reviews/assets/m4-textures-shadows.webp)
 
 ### 2. [跨境运营与导购 AI Copilot](https://github.com/zhaoruiheng2000/cross-border-ai-copilot)
 
